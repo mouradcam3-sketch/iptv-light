@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 group-title="Maroc Light",2M
+http://185.9.2.18/chid_218/index.m3u8
+#EXTINF:-1 group-title="Maroc Light",2M Monde
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+#EXTINF:-1 group-title="Maroc Light",Al Maghribia
+http://185.9.2.18/chid_205/index.m3u8
+#EXTINF:-1 group-title="Maroc Light",Arryadia
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 group-title="Maroc Light",Chada TV
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
+#EXTINF:-1 group-title="Maroc Light",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 group-title="Maroc Light",Medi1TV Maghreb
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+#EXTINF:-1 group-title="Maroc Light",Medi1TV Arabic
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
