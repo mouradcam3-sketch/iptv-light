@@ -143,3 +143,9 @@ https://live.presstv.co.uk/hls/ifilmar.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 group-title="أفلام عربية",OSN Movies Action
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 group-title="أطفال فرنسية",Junior
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="أطفال فرنسية",Nickelodeon Junior
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="أطفال فرنسية",Pluto TV Junior
+https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
