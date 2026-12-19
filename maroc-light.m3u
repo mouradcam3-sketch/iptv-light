@@ -1,151 +1,107 @@
 #EXTM3U
-#EXTINF:-1 group-title="قنوات مغربية",الأولى Al Aoula
+#EXTINF:-1 group-title="Maroc",Al Aoula
 https://streaming.snrtlive.ma/live/slaalaoula/slaalaoula.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",2M
+#EXTINF:-1 group-title="Maroc",2M
 http://185.9.2.18/chid_218/index.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",الرياضية Arryadia
+#EXTINF:-1 group-title="Maroc",Arryadia
 http://149.100.11.252:8000/play/a065/index.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",الرابعة Arrabia
+#EXTINF:-1 group-title="Maroc",Arrabia
 https://streaming.snrtlive.ma/live/slaarrabia/slaarrabia.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",تمازيغت Tamazight
+#EXTINF:-1 group-title="Maroc",Tamazight
 https://streaming.snrtlive.ma/live/slataamazight/slataamazight.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",السادسة Assadissa
+#EXTINF:-1 group-title="Maroc",Assadissa
 https://streaming.snrtlive.ma/live/slaassadissa/slaassadissa.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",أفلام Aflam
+#EXTINF:-1 group-title="Maroc",Aflam
 https://streaming.snrtlive.ma/live/slaaflam/slaaflam.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",المغربية Al Maghribia
+#EXTINF:-1 group-title="Maroc",Al Maghribia
 http://185.9.2.18/chid_205/index.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",العيون Laayoune
+#EXTINF:-1 group-title="Maroc",Laayoune
 https://streaming.snrtlive.ma/live/slalaayoune/slalaayoune.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",Medi1TV Maghreb
+#EXTINF:-1 group-title="Maroc",Medi1TV Maghreb
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",Medi1TV Arabic
+#EXTINF:-1 group-title="Maroc",Medi1TV Arabic
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",Medi1TV Afrique
+#EXTINF:-1 group-title="Maroc",Medi1TV Afrique
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",Chada TV
+#EXTINF:-1 group-title="Maroc",Chada TV
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
-#EXTINF:-1 group-title="قنوات مغربية",MBC 5
+#EXTINF:-1 group-title="Maroc",MBC 5
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-#EXTINF:-1 group-title="أخبار",France 24 Arabic
-https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="أخبار",France 24
-https://freem3u.xyz/api/live/play.m3u8?vid=10007
-#EXTINF:-1 group-title="أخبار",Euronews French
+#EXTINF:-1 group-title="Infos",Euronews French
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
-#EXTINF:-1 group-title="أخبار",Al Jazeera
-https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
-#EXTINF:-1 group-title="أخبار",Sky News Arabia
-https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 group-title="أخبار",Africanews French
+#EXTINF:-1 group-title="Infos",Africanews French
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
-#EXTINF:-1 group-title="أخبار",DW Arabic
-https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 group-title="أخبار",BBC News Europe
+#EXTINF:-1 group-title="Infos",BBC News Europe
 http://46.32.176.50/bbcworld/index.m3u8
-#EXTINF:-1 group-title="أخبار",CNN International MENA
+#EXTINF:-1 group-title="Infos",CNN International MENA
 http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",BFM TV
-https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",CNews
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",LCI
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",France 2
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",France 3
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",France 5
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",TF1
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",M6 SD
+#EXTINF:-1 group-title="Infos France",M6 SD
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",W9
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أخبار فرنسية",TMC
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="وثائقي",National Geographic Middle East
+#EXTINF:-1 group-title="Documentaires",National Geographic Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
-#EXTINF:-1 group-title="وثائقي",National Geographic Wild Middle East
+#EXTINF:-1 group-title="Documentaires",National Geographic Wild Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
-#EXTINF:-1 group-title="وثائقي",Animal Planet Europe
+#EXTINF:-1 group-title="Documentaires",Animal Planet Europe
 http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
-#EXTINF:-1 group-title="وثائقي",BBC Earth Middle East
+#EXTINF:-1 group-title="Documentaires",BBC Earth Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
-#EXTINF:-1 group-title="وثائقي",Asharq Documentary
-https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
-#EXTINF:-1 group-title="وثائقي",Asharq Discovery
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
-#EXTINF:-1 group-title="وثائقي",Investigation Discovery Europe
+#EXTINF:-1 group-title="Documentaires",Investigation Discovery Europe
 http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
-#EXTINF:-1 group-title="وثائقي",History (United States)
+#EXTINF:-1 group-title="Documentaires",History (United States)
 http://212.5.144.156:8080/history/index.m3u8
-#EXTINF:-1 group-title="ثقافة وطبيعة",arte (France)
+#EXTINF:-1 group-title="Culture & Nature",arte (France)
 http://5.180.164.197:8080/ARTEFR/index.m3u8
-#EXTINF:-1 group-title="ثقافة وطبيعة",Animaux
+#EXTINF:-1 group-title="Culture & Nature",Animaux
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="ثقافة وطبيعة",Pluto TV Animaux
+#EXTINF:-1 group-title="Culture & Nature",Pluto TV Animaux
 https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
-#EXTINF:-1 group-title="ثقافة وطبيعة",Investigation Discovery (France)
+#EXTINF:-1 group-title="Culture & Nature",Investigation Discovery (France)
 http://192.99.186.30/stream/81/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Boomerang (France) HD
+#EXTINF:-1 group-title="Enfants",Boomerang (France) HD
 http://41.205.93.154/BOOMERANG/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Canal J
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
-#EXTINF:-1 group-title="أطفال فرنسية",Gulli
-http://99.27.51.147:8080/Gulli/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Bob l'eponge
+#EXTINF:-1 group-title="Enfants",Bob l'eponge
 https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Cartoon Network MENA
+#EXTINF:-1 group-title="Enfants",Cartoon Network MENA
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Cartoonito MENA
+#EXTINF:-1 group-title="Enfants",Cartoonito MENA
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",BabyTV MENA
+#EXTINF:-1 group-title="Enfants",BabyTV MENA
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",MBC 3
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Spacetoon Arabic
+#EXTINF:-1 group-title="Enfants",Spacetoon Arabic
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Baraem
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
-#EXTINF:-1 group-title="أفلام",TCM Cinema
+#EXTINF:-1 group-title="Films",TCM Cinema
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
-#EXTINF:-1 group-title="أفلام",Action
+#EXTINF:-1 group-title="Films",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أفلام",13eme Rue
-http://92.5.166.217:3000/direct/1295685361
-#EXTINF:-1 group-title="أفلام",TF1 Series Films
+#EXTINF:-1 group-title="Films",TF1 Series Films
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أفلام",Cine+ Classic
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
-#EXTINF:-1 group-title="أفلام",Cine Action by Pluto TV
+#EXTINF:-1 group-title="Films",Cine Action by Pluto TV
 https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
-#EXTINF:-1 group-title="أفلام",Cine by Pluto TV
+#EXTINF:-1 group-title="Films",Cine by Pluto TV
 https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
-#EXTINF:-1 group-title="أفلام",Cine Horreur by Pluto TV
+#EXTINF:-1 group-title="Films",Cine Horreur by Pluto TV
 https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
-#EXTINF:-1 group-title="أفلام",Cine Romance by Pluto TV
+#EXTINF:-1 group-title="Films",Cine Romance by Pluto TV
 https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8
-#EXTINF:-1 group-title="أفلام",Cine Sci-Fi by Pluto TV
+#EXTINF:-1 group-title="Films",Cine Sci-Fi by Pluto TV
 https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8
-#EXTINF:-1 group-title="أفلام",Cine Thrillers by Pluto TV
+#EXTINF:-1 group-title="Films",Cine Thrillers by Pluto TV
 https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
-#EXTINF:-1 group-title="أفلام",Cine Western by Pluto TV
+#EXTINF:-1 group-title="Films",Cine Western by Pluto TV
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
-#EXTINF:-1 group-title="أفلام",Cine Retro by Pluto TV
+#EXTINF:-1 group-title="Films",Cine Retro by Pluto TV
 https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8
-#EXTINF:-1 group-title="أفلام عربية",Rotana Cinema KSA
+#EXTINF:-1 group-title="Films Arabes",Rotana Cinema KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أفلام عربية",iFilm Arabic
+#EXTINF:-1 group-title="Films Arabes",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
-#EXTINF:-1 group-title="أفلام عربية",TCM Middle East
+#EXTINF:-1 group-title="Films Arabes",TCM Middle East
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
-#EXTINF:-1 group-title="أفلام عربية",OSN Movies Action
+#EXTINF:-1 group-title="Films Arabes",OSN Movies Action
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Junior
+#EXTINF:-1 group-title="Enfants",Junior
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Nickelodeon Junior
+#EXTINF:-1 group-title="Enfants",Nickelodeon Junior
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="أطفال فرنسية",Pluto TV Junior
+#EXTINF:-1 group-title="Enfants",Pluto TV Junior
 https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
